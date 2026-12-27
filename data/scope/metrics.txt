@@ -1,0 +1,3 @@
+capture 4_2: raw max 0.716814 V, baseline -0.017067 V, corrected peak 146.78 A, Q(0..200us)=10.919 mC, equivalent C at 31.4V=347.7 uF
+capture 5: pack min=9.558 V, below 24.1V sampled duration=73.84 us, VDD min=4.028 V, CO first rising 2.5V=653.6800000000001, QM1 falling 2.5V=4955.2 us
+capture 6: pack min=13.483 V, below 24.1V sampled duration=27.76 us, VDD min=3.755 V, CO first rising 2.5V=None, QM1 falling 2.5V=None us

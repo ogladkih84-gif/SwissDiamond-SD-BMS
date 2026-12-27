@@ -1,0 +1,6 @@
+Main profile:
+PASS: monotone NTC table and interpolation, inherited motor tests; charger windows, buttons, thermal hysteresis, 60s recovery, session timer, sensor faults, CO/DO and voltage lockout while paused, disconnect and 200000 randomized ticks.
+Bench profile:
+PASS: monotone NTC table and interpolation, inherited motor tests; charger windows, buttons, thermal hysteresis, 60s recovery, session timer, sensor faults, CO/DO and voltage lockout while paused, disconnect and 200000 randomized ticks.
+Startup/ramp:
+PASS: observed CO/DO settling, startup timeout, fresh key, cold and non-cold reset, 0-50-100-50% ramp, charge interlock, immediate stop and fault.

@@ -1,0 +1,2 @@
+# Auto v2.1 optional monitor enhancement
+Same ICSP and wiring as Auto v2. Additional t/T starts passive watch of A0/A1/A2/A3 in MONITOR, u/U stops it; #pins lines use 0/1/~/? for low/high/mixed/not observed, not a high-speed logic analyzer. Switching/active ICSP disables the watch. Use v2 if only normal programming/UART is required. Arduino sketch includes upstream MIT text. Originals in legacy/ are only for historical traceability, not for use with Auto v2.

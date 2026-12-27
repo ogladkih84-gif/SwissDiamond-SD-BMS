@@ -1,0 +1,6 @@
+26.12.2026: original host GCC tests (below); subsequently owner compiled and supplied v1.2.1 HEX; charger-disconnect test reported working on board. See docs/ADDENDUM_2026-12-26.md.
+PASS: monotone NTC table and interpolation, inherited motor tests; charger windows, buttons, thermal hysteresis, 60s recovery, session timer, sensor faults, CO/DO and voltage lockout while paused, disconnect and 200000 randomized ticks.
+PASS: charge removal from wait/charge/pause/done/fault, 500 ms debounce, RGB off before latch release, held key, no restart with external supply, new charge and cold boot.
+PASS: RGB voltage bands, hysteresis, boot/off, fault, charge, temperature pause.
+PASS: observed CO/DO settling, startup timeout, fresh key, cold and non-cold reset, PWM first 150ms, 1-50-100-50% ramp, charge interlock, immediate stop and fault.
+PASS: monotone NTC table and interpolation, inherited motor tests; charger windows, buttons, thermal hysteresis, 60s recovery, session timer, sensor faults, CO/DO and voltage lockout while paused, disconnect and 200000 randomized ticks.

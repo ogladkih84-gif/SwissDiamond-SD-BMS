@@ -1,0 +1,44 @@
+# Local copy with personal PDF metadata. See page 9 of the final report.
+/hardware/SwissDiamond_Schematic_2026-12-27_OWNER.pdf
+
+# XC8 builds and local test programs
+build/
+dist/
+*.elf
+*.map
+*.lst
+*.o
+*.obj
+*.exe
+
+# Keep only verified firmware images, including historical releases.
+*.hex
+!/firmware/**/verified_hex/*.hex
+
+# New captures can contain device serial numbers and USB addresses.
+rigol_capture_*/
+bms_logs/
+*.uart.log
+
+# Local Python environments, editor settings and credentials
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+
+# OS files and local archives
+.DS_Store
+Thumbs.db
+*.rar
+*.zip
+*.7z

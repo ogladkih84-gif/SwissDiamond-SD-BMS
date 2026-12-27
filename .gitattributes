@@ -1,0 +1,10 @@
+# Keep the archived firmware and Intel HEX checksums independent of core.autocrlf.
+* text=auto eol=lf
+firmware/** -text !eol
+*.hex -text !eol
+*.bat -text !eol
+*.cmd -text !eol
+
+*.pdf binary !eol
+*.png binary !eol
+*.gz binary !eol

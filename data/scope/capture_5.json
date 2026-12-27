@@ -1,0 +1,92 @@
+{
+  "identity": "RIGOL TECHNOLOGIES,DHO804 (serial removed),00.01.05",
+  "exported_at": "2026-12-25T22:14:09.582980+03:00",
+  "channels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "channel_selection": "explicit",
+  "ch1": {
+    "channel": 1,
+    "memory_points": 1000000,
+    "stride": 5,
+    "preamble": {
+      "format": 0.0,
+      "type": 2.0,
+      "points": 1000000.0,
+      "count": 1.0,
+      "xinc": 1.6e-08,
+      "xorigin": -0.00568,
+      "xref": 0.0,
+      "yinc": 0.068267,
+      "yorigin": -29.0,
+      "yref": 128.0
+    },
+    "depth_reply": "1.0000E+06"
+  },
+  "ch2": {
+    "channel": 2,
+    "memory_points": 1000000,
+    "stride": 5,
+    "preamble": {
+      "format": 0.0,
+      "type": 2.0,
+      "points": 1000000.0,
+      "count": 1.0,
+      "xinc": 1.6e-08,
+      "xorigin": -0.00568,
+      "xref": 0.0,
+      "yinc": 0.068267,
+      "yorigin": -87.0,
+      "yref": 128.0
+    },
+    "depth_reply": "1.0000E+06"
+  },
+  "ch3": {
+    "channel": 3,
+    "memory_points": 1000000,
+    "stride": 5,
+    "preamble": {
+      "format": 0.0,
+      "type": 2.0,
+      "points": 1000000.0,
+      "count": 1.0,
+      "xinc": 1.6e-08,
+      "xorigin": -0.00568,
+      "xref": 0.0,
+      "yinc": 0.17067,
+      "yorigin": -99.0,
+      "yref": 128.0
+    },
+    "depth_reply": "1.0000E+06"
+  },
+  "ch4": {
+    "channel": 4,
+    "memory_points": 1000000,
+    "stride": 5,
+    "preamble": {
+      "format": 0.0,
+      "type": 2.0,
+      "points": 1000000.0,
+      "count": 1.0,
+      "xinc": 1.6e-08,
+      "xorigin": -0.00568,
+      "xref": 0.0,
+      "yinc": 0.068267,
+      "yorigin": 24.0,
+      "yref": 128.0
+    },
+    "depth_reply": "1.0000E+06"
+  },
+  "rows": 200000,
+  "sample_interval_s": 8e-08,
+  "sampling": "Каждый N-й исходный отсчёт; фильтрация и усреднение не применялись.",
+  "channel_meanings": {
+    "ch1": "CO (PIC input)",
+    "ch2": "QM1 gate command",
+    "ch3": "pack terminal voltage",
+    "ch4": "PIC VDD"
+  }
+}
