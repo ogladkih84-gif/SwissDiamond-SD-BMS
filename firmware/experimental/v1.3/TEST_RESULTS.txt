@@ -1,5 +1,0 @@
-Host GCC, no target XC8 / no real hardware:
-PASS: monotone NTC table and interpolation, inherited motor tests; charger windows, buttons, thermal hysteresis, 60s recovery, session timer, sensor faults, CO/DO and voltage lockout while paused, disconnect and 200000 randomized ticks.
-PASS: stages, quiet intervals, proof, timeout, trip hold, all stage faults, motor ramp, mode switching, STOP, charger interlock.
-PASS: monotone NTC table and interpolation, inherited motor tests; charger windows, buttons, thermal hysteresis, 60s recovery, session timer, sensor faults, CO/DO and voltage lockout while paused, disconnect and 200000 randomized ticks.
-PASS: v1.2 inherited numeric thresholds, NTC table, charge timers and ramp unchanged.

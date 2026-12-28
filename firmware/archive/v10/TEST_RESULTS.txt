@@ -1,2 +1,0 @@
-PASS: monotone NTC table and interpolation, inherited motor tests; charger windows, buttons, thermal hysteresis, 60s recovery, session timer, sensor faults, CO/DO and voltage lockout while paused, disconnect and 200000 randomized ticks.
-PASS: user NTC settings, SOC bands, hysteresis, fault/off indication, charge lockout (100000 ticks).

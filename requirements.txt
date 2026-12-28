@@ -1,4 +1,2 @@
 pyserial
-pyvisa
-numpy
 matplotlib

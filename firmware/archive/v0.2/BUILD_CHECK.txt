@@ -1,9 +1,0 @@
-v0.2 verification status:
-PASS: host GCC C99 tests of bench_logic.h, -Wall -Wextra -Werror -pedantic.
-Tested power-on with SPEED held, all 4 selections, pulse timeout, no
-retrigger without release, CO/DO, bench range guards, ON, release, and
-100000 deterministic randomized input samples.
-PASS: build.py HEX validator on original hardware-tested v0.1 LATCH.
-CONFIG1=178C CONFIG2=3DFD CONFIG3=3FFF CONFIG4=3FFF.
-BLOCKED: XC8 absent. No PIC v0.2 HEX produced or target compile performed.
-No hardware execution or pulse timing verification.

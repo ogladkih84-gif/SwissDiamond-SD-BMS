@@ -1,9 +1,0 @@
-Main profile:
-PASS: monotone NTC table and interpolation, inherited motor tests; charger windows, buttons, thermal hysteresis, 60s recovery, session timer, sensor faults, CO/DO and voltage lockout while paused, disconnect and 200000 randomized ticks.
-Bench charge profile:
-PASS: monotone NTC table and interpolation, inherited motor tests; charger windows, buttons, thermal hysteresis, 60s recovery, session timer, sensor faults, CO/DO and voltage lockout while paused, disconnect and 200000 randomized ticks.
-Startup and ramp:
-PASS: observed CO/DO settling, startup timeout, fresh key, cold and non-cold reset, PWM first 150ms, 1-50-100-50% ramp, charge interlock, immediate stop and fault.
-PASS: prestart fault on last tick, CO/DO, FVR, pack, NTC, short, sustained overcurrent, STOP and charge insertion. No delayed restart.
-XC8 not present; PIC HEX not compiled. Hardware test pending.
-PASS: all inherited macro values except START_TICKS identical; NTC table and converter byte-identical.
